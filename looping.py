@@ -13,3 +13,5 @@ for a,b in zip(list,list2):
 reverse=[1,2,3,4,5,7,8]
 for i in reversed(reverse):
   print(i)
+#simliar sorted and set funnction are used  
+# the sorted function return the value in the sorted order and the set function remove the duplicate value from that 
